@@ -16,7 +16,6 @@ Sou estudante de Engenharia de Software pela UGB e atuo como freelancer. Desenvo
 ![Flask](https://img.shields.io/badge/Flask-1e1b2a?style=flat-square&logo=flask&logoColor=4fd6c4)
 ![HTML](https://img.shields.io/badge/HTML-1e1b2a?style=flat-square&logo=html5&logoColor=e0a050)
 ![CSS](https://img.shields.io/badge/CSS-1e1b2a?style=flat-square&logo=css&logoColor=4fd6c4)
-![JavaScript](https://img.shields.io/badge/JavaScript-1e1b2a?style=flat-square&logo=javascript&logoColor=e0a050)
 ![MySQL](https://img.shields.io/badge/MySQL-1e1b2a?style=flat-square&logo=mysql&logoColor=4fd6c4)
 
 ### 03 / Projetos
