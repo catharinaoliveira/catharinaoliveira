@@ -31,10 +31,3 @@ Sou estudante de Engenharia de Software pela UGB e atuo como freelancer. Desenvo
 
 As demonstrações dos projetos pessoais estão disponíveis no [meu portfólio](https://catharinadeoliveira.vercel.app).
 
----
-
-<div align="center">
-
-<sub>DESENVOLVIMENTO DE SOFTWARE · 2026</sub>
-
-</div>
